@@ -4,7 +4,7 @@ WORKDIR '/app'
 
 COPY package.json .
 RUN npm install -g npm@12.2.3
-RUN npm install --save-dev @testing-library/react
+# RUN npm install --save-dev @testing-library/react
 
 COPY . .
 
